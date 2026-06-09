@@ -1,0 +1,34 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# env — never commit the API key
+.env
+.env.local
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+
+# uploaded/generated bills are never persisted, but ignore any stray output
+/tmp
+
+# --- Confidential / out-of-scope: never publish to this repo ---
+# Sample/customer bills (contain PII). Keep locally for testing only.
+/bills
+# Other Emit Solar engagement material that does not belong in the parser repo.
+/client_input_8June2026
+/New TP Generator_03062026
+EmitSolar_Concept_Note_*.docx
+EmitSolar_Internal_Briefing.md
+# Phase 2 prototype (separate artifact; embeds real bill figures).
+bill-decoder-prototype.html
